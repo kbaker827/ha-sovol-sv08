@@ -2,6 +2,8 @@
 
 # ha-sovol-sv08
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 > A Home Assistant custom integration for the **Sovol SV08** 3D printer.
 > Live status, temperatures, camera, print controls, quad gantry leveling,
 > bed mesh, preheat presets and a built-in dashboard card. No cloud needed.
